@@ -7,8 +7,8 @@ export const COMPANY = {
   website: 'www.nexoratechpvtltd.com',
   websiteUrl: 'https://www.nexoratechpvtltd.com',
   email: 'info@nexoratechpvtltd.com',
-  phone: '+91 7542012664',
-  phoneIntl: '+917542012664',
+  phone: '+91 7542812664',
+  phoneIntl: '+917542812664',
   regFee: 99,
   minUsers: 5,
 };
