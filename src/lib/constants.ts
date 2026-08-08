@@ -1,0 +1,62 @@
+export const COMPANY = {
+  name: 'NexoraTech Pvt. Ltd.',
+  brand: 'NexoraTech',
+  product: 'FULL SOLUTION',
+  tagline: 'Smart Technology. Smarter Business Growth.',
+  positioning: 'Complete Real Estate Business Management Platform',
+  website: 'www.nexoratechpvtltd.com',
+  websiteUrl: 'https://www.nexoratechpvtltd.com',
+  email: 'info@nexoratechpvtltd.com',
+  phone: '+91 7542012664',
+  phoneIntl: '+917542012664',
+  regFee: 99,
+  minUsers: 5,
+};
+
+export const NAV_LINKS = [
+  { label: 'Features', href: '#features' },
+  { label: 'Solutions', href: '#modules' },
+  { label: 'Pricing', href: '#pricing' },
+  { label: 'Benefits', href: '#benefits' },
+  { label: 'FAQ', href: '#faq' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const PLANS = [
+  {
+    id: 'monthly',
+    name: '1 Month Plan',
+    perUser: 1299,
+    period: 'per month',
+    total: 1299,
+    perMonthCost: 1299,
+    duration: '1 month',
+    save: null as number | null,
+    cta: 'Pay ₹1,299 for 1 Month',
+    popular: false,
+  },
+  {
+    id: 'quarterly',
+    name: '3 Months Plan',
+    perUser: 3999,
+    period: 'for 3 months',
+    total: 3999,
+    perMonthCost: 1333,
+    duration: '3 months',
+    save: 198,
+    cta: 'Get 3 Month Plan',
+    popular: true,
+  },
+  {
+    id: 'yearly',
+    name: '12 Months Plan',
+    perUser: 12999,
+    period: 'for 12 months',
+    total: 12999,
+    perMonthCost: 1083,
+    duration: '12 months',
+    save: 2592,
+    cta: 'Get 12 Month Plan',
+    popular: false,
+  },
+];
