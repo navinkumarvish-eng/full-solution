@@ -665,7 +665,7 @@ export function Footer() {
             >
 
               <a
-                href="#"
+                href="#terms"
                 className="transition hover:text-[#55d98a]"
               >
                 Terms &amp; Conditions
@@ -676,7 +676,7 @@ export function Footer() {
               </span>
 
               <a
-                href="#"
+                href="#privacy"
                 className="transition hover:text-[#55d98a]"
               >
                 Privacy Policy

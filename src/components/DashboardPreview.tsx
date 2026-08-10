@@ -68,7 +68,7 @@ export function DashboardPreview() {
   const months = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O'];
 
   return (
-    <div ref={ref} className="relative">
+    <div ref={ref} className="relative mx-auto w-full max-w-[560px] lg:mx-0 lg:max-w-none">
       {/* glow */}
       <div className="absolute -inset-6 -z-10 rounded-[2rem] bg-gradient-to-tr from-navy-500/20 via-brand-green/10 to-transparent blur-2xl" />
 
@@ -79,16 +79,16 @@ export function DashboardPreview() {
         className="overflow-hidden rounded-2xl border border-navy-100 bg-white shadow-card"
       >
         {/* browser bar */}
-        <div className="flex items-center gap-2 border-b border-navy-100 bg-brand-light px-4 py-3">
+        <div className="flex items-center gap-2 border-b border-navy-100 bg-brand-light px-3 py-2.5 sm:px-4 sm:py-3">
           <span className="h-2.5 w-2.5 rounded-full bg-rose-400" />
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400" />
           <span className="h-2.5 w-2.5 rounded-full bg-brand-green" />
-          <div className="ml-3 flex-1 rounded-md bg-white px-3 py-1 text-[11px] text-navy-300">
+          <div className="ml-3 flex-1 rounded-md bg-white px-2.5 py-1 text-[10px] text-navy-300 sm:px-3 sm:text-[11px]">
             app.nexoratech.com/dashboard
           </div>
         </div>
 
-        <div className="p-4 sm:p-5">
+        <div className="p-3 sm:p-4 lg:p-5">
           {/* header row */}
           <div className="flex items-center justify-between">
             <div>
@@ -101,7 +101,7 @@ export function DashboardPreview() {
           </div>
 
           {/* stats grid */}
-          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <Stat icon={Users} label="Total Leads" value={1284} delta="12.4%" delay={0.1} start={inView} />
             <Stat icon={Building2} label="Active Projects" value={36} delta="8.1%" delay={0.18} start={inView} />
             <Stat icon={MapPin} label="Site Visits" value={428} delta="5.7%" delay={0.26} start={inView} />
@@ -113,12 +113,12 @@ export function DashboardPreview() {
           </div>
 
           {/* chart */}
-          <div className="mt-4 rounded-xl border border-navy-100 bg-white p-4">
+          <div className="mt-4 rounded-xl border border-navy-100 bg-white p-3 sm:p-4">
             <div className="flex items-center justify-between">
               <p className="text-xs font-semibold text-navy-700">Sales Performance</p>
               <p className="text-[11px] font-medium text-brand-green">+24% vs last cycle</p>
             </div>
-            <div className="mt-4 flex h-28 items-end gap-1.5">
+            <div className="mt-4 flex h-24 items-end gap-1.5 sm:h-28">
               {bars.map((h, i) => (
                 <motion.div
                   key={i}
