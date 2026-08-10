@@ -88,27 +88,3 @@ function App() {
 }
 
 export default App;
-  return (
-    <div className="min-h-screen bg-white">
-      <Navbar />
-      <main>
-        <Hero />
-        <TrustStrip />
-        <Features />
-        <Workflow />
-        <Modules />
-        <MobileApp />
-        <Integrations />
-        <Pricing />
-        <Benefits />
-        <CTA />
-        <FAQ />
-        <Contact />
-      </main>
-      <Footer />
-      <FloatingActions />
-    </div>
-  );
-}
-
-export default App;
