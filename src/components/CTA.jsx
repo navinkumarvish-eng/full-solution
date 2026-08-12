@@ -11,12 +11,12 @@ const PILLARS = [
 
 export function CTA() {
   return (
-    <section className="relative overflow-hidden bg-navy-800">
-      <div className="pointer-events-none absolute inset-0 bg-grid-navy opacity-40" />
-      <div className="pointer-events-none absolute -left-20 top-0 h-72 w-72 rounded-full bg-brand-green/20 blur-3xl" />
-      <div className="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-navy-500/30 blur-3xl" />
+    <section className="relative overflow-hidden bg-[#12041f]">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(139,92,246,0.45),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(236,72,153,0.35),transparent_25%)]" />
+      <div className="pointer-events-none absolute -left-24 top-0 h-80 w-80 rounded-full bg-fuchsia-500/15 blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-violet-500/15 blur-3xl" />
 
-      <div className="container-x relative max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <div className="container-x relative max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-18">
         <div className="mx-auto max-w-3xl text-center">
           <motion.span
             initial={{ opacity: 0, y: 16 }}
@@ -79,7 +79,7 @@ export function CTA() {
         </div>
 
         {/* pillars */}
-        <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+        <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-3">
           {PILLARS.map((p, i) => (
             <motion.div
               key={p.title}

@@ -59,4 +59,30 @@ export const PLANS = [
     cta: 'Get 12 Month Plan',
     popular: false,
   },
+  {
+    id: 'lifetime',
+    name: 'Lifetime Plan',
+    perUser: 299000,
+    period: 'one-time',
+    total: 299000,
+    perMonthCost: 299000,
+    duration: 'lifetime',
+    save: null as number | null,
+    cta: 'Buy Lifetime Plan',
+    popular: false,
+    unlimited: true,
+    lifetime: true,
+  },
 ];
+
+// Compute sale and regular prices for display (regular = sale + 4999)
+for (const p of PLANS) {
+  // salePrice: current total
+  // regularPrice: higher crossed-out price shown in UI
+  // eslint-disable-next-line @typescript-eslint/ban-ts-comment
+  // @ts-ignore
+  p.salePrice = p.total;
+  // eslint-disable-next-line @typescript-eslint/ban-ts-comment
+  // @ts-ignore
+  p.regularPrice = p.total + 4999;
+}

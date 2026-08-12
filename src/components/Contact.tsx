@@ -8,13 +8,14 @@ import { supabase } from '@/lib/supabase';
 type FormState = {
   name: string;
   company: string;
+  city: string;
   mobile: string;
   email: string;
   numUsers: string;
   message: string;
 };
 
-const EMPTY: FormState = { name: '', company: '', mobile: '', email: '', numUsers: '', message: '' };
+const EMPTY: FormState = { name: '', company: '', city: '', mobile: '', email: '', numUsers: '', message: '' };
 
 export function Contact() {
   const [form, setForm] = useState<FormState>(EMPTY);
@@ -26,6 +27,7 @@ export function Contact() {
     if (!form.name.trim()) e.name = 'Please enter your name';
     if (!form.mobile.trim()) e.mobile = 'Please enter your mobile number';
     else if (!/^[0-9+\-\s]{7,15}$/.test(form.mobile.trim())) e.mobile = 'Enter a valid mobile number';
+    if (!form.city.trim()) e.city = 'Please enter your city';
     if (form.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) e.email = 'Enter a valid email';
     if (form.numUsers && (Number(form.numUsers) < 1 || Number(form.numUsers) > 1000)) e.numUsers = 'Enter a valid number';
     setErrors(e);
@@ -40,6 +42,7 @@ export function Contact() {
       const payload = {
         name: form.name.trim(),
         company: form.company.trim() || null,
+        city: form.city.trim() || null,
         mobile: form.mobile.trim(),
         email: form.email.trim() || null,
         num_users: form.numUsers ? Number(form.numUsers) : null,
@@ -52,6 +55,23 @@ export function Contact() {
         // graceful fallback if Supabase is not configured
         await new Promise((r) => setTimeout(r, 900));
       }
+
+      const whatsappText = [
+        `Hi ${COMPANY.brand},`,
+        `Name: ${payload.name}`,
+        `Company: ${payload.company || 'N/A'}`,
+        `City: ${payload.city || 'N/A'}`,
+        `Mobile: ${payload.mobile}`,
+        `Email: ${payload.email || 'N/A'}`,
+        `Users: ${payload.num_users ?? 'N/A'}`,
+        `Message: ${payload.message || 'N/A'}`,
+      ].join('\n');
+      const whatsappNumber = COMPANY.phoneIntl.replace(/\D/g, '');
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)}`;
+      if (typeof window !== 'undefined') {
+        window.open(whatsappUrl, '_blank');
+      }
+
       setStatus('success');
       setForm(EMPTY);
     } catch {
@@ -178,6 +198,15 @@ export function Contact() {
                       value={form.company}
                       onChange={set('company')}
                       error={errors.company}
+                    />
+                    <Field
+                      icon={MapPin}
+                      label="City"
+                      placeholder="Your city"
+                      value={form.city}
+                      onChange={set('city')}
+                      error={errors.city}
+                      required
                     />
                     <Field
                       icon={Phone}

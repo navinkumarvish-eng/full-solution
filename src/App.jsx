@@ -14,6 +14,7 @@ import { FAQ } from '@/components/FAQ';
 import { Contact } from '@/components/Contact';
 import { Footer } from '@/components/Footer';
 import { FloatingActions } from '@/components/FloatingActions';
+import DemoPopup from './components/DemoPopup';
 import Privacy from './components/Privacy';
 import TermsConditions from './components/TermsConditions';
 
@@ -47,6 +48,7 @@ function App() {
         </main>
         <Footer />
         <FloatingActions />
+        <DemoPopup />
       </div>
     );
   }
@@ -60,6 +62,7 @@ function App() {
         </main>
         <Footer />
         <FloatingActions />
+        <DemoPopup />
       </div>
     );
   }
@@ -83,6 +86,7 @@ function App() {
       </main>
       <Footer />
       <FloatingActions />
+      <DemoPopup />
     </div>
   );
 }
