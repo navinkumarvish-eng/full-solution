@@ -53,11 +53,7 @@ function PhoneMockup({ offset = 0 }) {
 
 export function MobileApp() {
   return (
-    // <section className="section-pad relative overflow-hidden bg-navy-800">
-    //   <div className="pointer-events-none absolute inset-0 bg-grid-navy opacity-50" />
-    //   <div className="pointer-events-none absolute -left-20 top-1/3 h-72 w-72 rounded-full bg-brand-green/20 blur-3xl" />
-    //   <div className="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-navy-500/30 blur-3xl" />
-
+   
 
         <section className="section-pad relative overflow-hidden bg-[url('/02.png')] bg-cover bg-center bg-no-repeat">
       <div className="container-x relative max-w-7xl">

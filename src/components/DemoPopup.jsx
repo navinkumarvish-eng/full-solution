@@ -246,26 +246,24 @@ export default function DemoPopup() {
 
           background-repeat: no-repeat;
 
-          // background-size: 300px 205px;
+          background-size: 300px 205px;
 
-          //  background-position: 125px 225px;
+           background-position: 125px 225px;
 
-           background-size: 230px 405px;
-
-           background-position: 170px 75px;
+          
         }
 
         .left-image2 {
           position: absolute;
           inset: 0;
 
-          background-image: url("/loop2.gif");
+          background-image: url("/mob.png");
 
           background-repeat: no-repeat;
 
-          background-size: 280px 335px;
+          background-size: 150px 270px;
 
-           background-position: -35px 75px;
+           background-position: 30px 95px;
         }
            
 
@@ -783,9 +781,15 @@ export default function DemoPopup() {
       `}</style>
 
       {showPopup && (
-          <div className="popup-overlay">
+          <div 
+            className="popup-overlay"
+            onClick={() => setShowPopup(false)}
+          >
 
-            <div className="popup">
+            <div 
+              className="popup"
+              onClick={(e) => e.stopPropagation()}
+            >
 
               {/* CLOSE */}
               <button
