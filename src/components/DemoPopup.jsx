@@ -246,9 +246,13 @@ export default function DemoPopup() {
 
           background-repeat: no-repeat;
 
-          background-size: 300px 205px;
+          // background-size: 300px 205px;
 
-           background-position: 125px 225px;
+          //  background-position: 125px 225px;
+
+           background-size: 230px 405px;
+
+           background-position: 170px 75px;
         }
 
         .left-image2 {
@@ -309,7 +313,7 @@ export default function DemoPopup() {
           position: absolute;
 
           left: 22px;
-          bottom: 0px;
+          bottom: 6px;
 
           display: flex;
 
@@ -321,7 +325,7 @@ export default function DemoPopup() {
         }
 
         .google {
-          font-size: 17px;
+          font-size: 19px;
           font-weight: 700;
           color: #4285f4;
         }
@@ -329,7 +333,7 @@ export default function DemoPopup() {
         .stars {
           color: #ffd21c;
 
-          font-size: 8px;
+          font-size: 10px;
 
           letter-spacing: 1px;
         }
@@ -337,7 +341,7 @@ export default function DemoPopup() {
         .rating-text {
           color: white;
 
-          font-size: 5px;
+          font-size: 8px;
 
           font-weight: 600;
         }
