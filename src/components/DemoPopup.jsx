@@ -246,9 +246,9 @@ export default function DemoPopup() {
 
           background-repeat: no-repeat;
 
-          background-size: 220px 205px;
+          background-size: 300px 205px;
 
-           background-position: 175px 235px;
+           background-position: 125px 225px;
         }
 
         .left-image2 {
@@ -261,7 +261,7 @@ export default function DemoPopup() {
 
           background-size: 280px 335px;
 
-           background-position: -25px 85px;
+           background-position: -35px 75px;
         }
            
 
@@ -278,13 +278,13 @@ export default function DemoPopup() {
 
           color: #ffffff;
 
-          font-size: clamp(22px, 2.4vw, 20px);
+          font-size: clamp(16px, 2.4vw, 16px);
 
           font-weight: 800;
 
           line-height: 1.14;
 
-          letter-spacing: -0.8px;
+          letter-spacing: 1.8px;
         }
 
         .left-content p {
@@ -587,7 +587,8 @@ export default function DemoPopup() {
         @media (max-width: 560px) {
 
           .popup-overlay {
-            align-items: flex-start;
+            align-items: center;
+            justify-content: center;
 
             padding: 8px;
 
@@ -805,10 +806,37 @@ export default function DemoPopup() {
                    
                   </h3>
 
-                  <p>
-                    Book a free demo and see how you can
-                    close more deals, faster!
-                  </p>
+                  <div
+  style={{
+    display: "flex",
+    alignItems: "baseline",
+    gap: "8px",
+    whiteSpace: "nowrap",
+  }}
+>
+  <h3
+    style={{
+      color: "yellow",
+      fontSize: "27px",
+      margin: 0,
+      paddingTop: "10px",
+      lineHeight: 1,
+    }}
+  >
+    Full Solution
+  </h3>
+
+  <span
+    style={{
+      color: "#ffffff",
+      fontSize: "12px",
+      fontWeight: "400",
+    }}
+  >
+    - LEAD se DEAL tak
+  </span>
+</div>
+                  
 
                 </div>
 

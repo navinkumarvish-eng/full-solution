@@ -15,6 +15,26 @@ import { COMPANY, NAV_LINKS } from '@/lib/constants';
 export function Navbar() {
   const [open, setOpen] = useState(false);
 
+  const handleNavClick = (href) => {
+    setOpen(false);
+
+    if (typeof window === 'undefined' || !href) return;
+
+    const target = document.querySelector(href);
+    if (!target) {
+      window.location.hash = href;
+      return;
+    }
+
+    const offset = 88;
+    const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+
+    setTimeout(() => {
+      window.scrollTo({ top, behavior: 'smooth' });
+      window.history.pushState(null, '', href);
+    }, 80);
+  };
+
   return (
     <header className="fixed inset-x-0 top-0 z-50 w-full bg-white">
 
@@ -35,7 +55,7 @@ export function Navbar() {
     <marquee
       behavior="scroll"
       direction="left"
-      scrollAmount="5"
+      scrollamount="5"
       className="text-sm font-medium text-white"
     >
       <span className="mr-2 text-[#9CFFCB]">●</span>
@@ -147,6 +167,10 @@ export function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
+                onClick={(event) => {
+                  event.preventDefault();
+                  handleNavClick(link.href);
+                }}
                 className="
                   group
                   relative
@@ -309,7 +333,10 @@ export function Navbar() {
                     <motion.a
                       key={link.href}
                       href={link.href}
-                      onClick={() => setOpen(false)}
+                      onClick={(event) => {
+                        event.preventDefault();
+                        handleNavClick(link.href);
+                      }}
                       initial={{
                         opacity: 0,
                         x: -15,
@@ -357,7 +384,10 @@ export function Navbar() {
                 {/* Mobile CTA */}
                 <motion.a
                   href="#contact"
-                  onClick={() => setOpen(false)}
+                  onClick={(event) => {
+                    event.preventDefault();
+                    handleNavClick('#contact');
+                  }}
                   initial={{
                     opacity: 0,
                     y: 10,
